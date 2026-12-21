@@ -1,0 +1,11 @@
+# Never commit personal router configs, subscriptions, or backups
+*.yaml
+*.yml
+*.bak
+*.log
+*.state
+.DS_Store
+Thumbs.db
+tmp/
+backup/
+subctl-backup/

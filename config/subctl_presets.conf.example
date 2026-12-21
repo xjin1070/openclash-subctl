@@ -1,0 +1,21 @@
+# OpenClash SubCtl 策略组预设配置
+# 1 = 启用该预设策略组和分流规则，0 = 关闭
+# 修改后在「订阅控制」点击「立即合并并热重载」或运行 merge_subs.sh --apply 生效
+
+# AI 嵌套组：AI 默认 / OpenAI / Claude / Gemini / Grok
+ENABLE_AI=1
+
+# 谷歌嵌套组：谷歌服务 / 谷歌下载（支持下载测速）
+ENABLE_GOOGLE=1
+
+# Apple 嵌套组：Apple / APP Store（支持下载测速）
+ENABLE_APPLE=1
+
+# 流媒体嵌套组：流媒体默认 / YouTube / Netflix / Disney+ / Spotify / Tiktok
+ENABLE_STREAMING=1
+
+# Minecraft 官方服务器分流组
+ENABLE_MINECRAFT=1
+
+# 常用开发与通讯分流组：Telegram / Github
+ENABLE_SOCIAL=1
